@@ -55,8 +55,8 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| Cards | GET fetch the list of cards, GET Finds Card by Global ID, GET GET Sets |
-| Filters | GET GET Categories, GET GET Dex Ids, GET GET Energy Types, GET GET Hp, GET GET Illustrators, GET GET Rarities, GET GET Regulation Marks, GET GET Retreats, GET GET Series, GET GET Sets, GET GET Stages, GET GET Suffixes, GET GET Trainer Types, GET GET Types, GET GET Variants |
+| Cards | Get fetch the list of cards, Get finds card by global id, Get sets |
+| Filters | Get categories, Get dex ids, Get energy types, Get hp, Get illustrators, Get rarities, Get regulation marks, Get retreats, Get series, Get sets, Get stages, Get suffixes, Get trainer types, Get types, Get variants |
 
 ---
 
